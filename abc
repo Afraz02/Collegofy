@@ -1,0 +1,11 @@
+# Include only .java and .xml files
+
+# Exclude everything by default
+*
+
+# But include all folders (so Git can check files inside them)
+!*/
+
+# Only include Java and XML source files
+!*.java
+!*.xml
